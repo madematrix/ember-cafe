@@ -43,7 +43,7 @@ export const business = {
   tagline: "Slow coffee, warm plates, a table that's yours for the afternoon.",
   shortDescription:
     "Ember Café is a neighbourhood café serving single-origin coffee, all-day breakfast and wood-fired plates.",
-  siteUrl: "https://ember-cafe-demo.vercel.app", // change to the live domain
+  siteUrl: "https://cafe.madematrix.com", // change to the live domain
   locale: "en_US",
   timezone: "Asia/Kolkata", // used for the "Open now" status
   priceRange: "₹₹",
